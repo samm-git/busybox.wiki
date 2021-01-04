@@ -1,1 +1,15 @@
 Welcome to the busybox wiki!
+
+This is a temporary home for the BusyBox FreeBSD
+
+## Goal
+
+BusyBox combines tiny versions of many common UNIX utilities into a single small executable. It provides replacements for most of the utilities you usually find in GNU fileutils, shellutils, etc. Goal is to have it up and running on the FreeBSD. This could be very helpful on embedded space or for other purposes.
+
+## Current state
+
+BusyBox is available in the FreeBSD ports tree. So far following applets are enabled and tested:
+
+`addgroup` `ar` `arch` `ash` `awk` `base64` `basename` `bc` `bunzip2` `bzcat` `bzip2` `cal` `cat` `chgrp` `chmod` `chown` `chroot` `cksum` `clear` `cmp` `comm` `cp` `cpio` `crond` `crontab` `cttyhack` `cut` `dc` `dd` `delgroup` `diff` `dirname` `dnsd` `dos2unix` `dpkg` `dpkg-deb` `du` `echo` `ed` `env` `expand` `expr` `factor` `fakeidentd` `fallocate` `false` `fatattr` `find` `flock` `fold` `fsync` `ftpd` `ftpget` `ftpput` `getopt` `grep` `groups` `gunzip` `gzip` `hd` `head` `hexdump` `hexedit` `hostid` `hostname` `httpd` `id` `inetd` `install` `iostat` `ipcalc` `kill` `killall` `killall5` `klogd` `less` `link` `ln` `logger` `logname` `logread` `lpq` `lpr` `ls` `lzcat` `lzma` `lzop` `makemime` `man` `md5sum` `microcom` `mim` `mkdir` `mkfifo` `mknod` `mktemp` `more` `mpstat` `mv` `nc` `nice` `nl` `nmeter` `nohup` `nologin` `nslookup` `ntpd` `nuke` `od` `paste` `patch` `pgrep` `pidof` `ping` `ping6` `pipe_progress` `pkill` `pmap` `popmaildir` `poweroff` `printenv` `printf` `ps` `pscan` `pwd` `pwdx` `readlink` `readprofile` `realpath` `reboot` `reformime` `renice` `reset` `resize` `resume` `rev` `rm` `rmdir` `rpm` `rpm2cpio` `run-parts` `scriptreplay` `sed` `sendmail` `seq` `setsid` `sh` `sha1sum` `sha256sum` `sha3sum` `sha512sum` `shred` `shuf` `sleep` `smemcap` `sort` `split` `ssl_client` `stat` `strings` `stty` `su` `sulogin` `sum` `svok` `sync` `syslogd` `tail` `tar` `tcpsvd` `tee` `telnet` `telnetd` `test` `tftp` `tftpd` `timeout` `top` `touch` `tr` `traceroute` `traceroute6` `true` `truncate` `ts` `tty` `ttysize` `uname` `uncompress` `unexpand` `uniq` `unix2dos` `unlink` `unlzma` `unxz` `unzip` `usleep` `uudecode` `uuencode` `vi` `volname` `watch` `wc` `wget` `which` `whoami` `xargs` `xxd` `xz` `xzcat` `yes` `zcat`
+
+All FreeBSD specific patches are shared with upstream.
