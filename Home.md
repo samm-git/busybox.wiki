@@ -24,3 +24,4 @@ All FreeBSD specific patches are shared with upstream.
 - `CONFIG_FEATURE_STAT_FILESYSTEM` - `error: incomplete definition of type 'struct statfs'`
 - `CONFIG_FEATURE_SYNC_FANCY` - `ld: error: undefined symbol: syncfs`
 - `CONFIG_UPTIME`, `CONFIG_FREE` - depends on sysinfo(), see https://code.google.com/archive/p/sysinfo-bsd/source/default/source for the sample wrapper
+- `CONFIG_BEEP` - depends on KIOCSOUND ioctl, SPKRTONE is a BSD option
