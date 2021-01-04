@@ -20,4 +20,5 @@ All FreeBSD specific patches are shared with upstream.
 - `CONFIG_ARPING` - BSD code to deal with raw socket is very different, not sure that porting this tool worth it. OSS arping using libnet as abstraction layer to solve it.
 - `CONFIG_DF` - Error on build, `libbb/find_mount_point.c:10:10: fatal error: 'mntent.h' file not found`
 - `CONFIG_NPROC` - `ld: error: undefined symbol: sched_getaffinity`
-- `CONFIG_FEATURE_STAT_FILESYSTEM` `error: incomplete definition of type 'struct statfs'`
+- `CONFIG_FEATURE_STAT_FILESYSTEM` - `error: incomplete definition of type 'struct statfs'`
+- `CONFIG_FEATURE_SYNC_FANCY` - `ld: error: undefined symbol: syncfs`
