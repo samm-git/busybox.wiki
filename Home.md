@@ -18,3 +18,6 @@ All FreeBSD specific patches are shared with upstream.
 
 - `CONFIG_UDPSVD` is not working, as udpio.c depends on `IP_PKTINFO` which is n/a on FreeBSD. Code needs to be adopted to use `IP_RECVDSTADDR` on BSD.
 - `CONFIG_ARPING` - BSD code to deal with raw socket is very different, not sure that porting this tool worth it. OSS arping using libnet as abstraction layer to solve it.
+- `CONFIG_DF` - Error on build, `libbb/find_mount_point.c:10:10: fatal error: 'mntent.h' file not found`
+- `CONFIG_NPROC` - `ld: error: undefined symbol: sched_getaffinity`
+- `CONFIG_FEATURE_STAT_FILESYSTEM` `error: incomplete definition of type 'struct statfs'`
