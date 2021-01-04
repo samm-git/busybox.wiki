@@ -26,3 +26,4 @@ All FreeBSD specific patches are shared with upstream.
 - `CONFIG_UPTIME`, `CONFIG_FREE` - depends on sysinfo(), see https://code.google.com/archive/p/sysinfo-bsd/source/default/source for the sample wrapper
 - `CONFIG_BEEP` - depends on KIOCSOUND ioctl, SPKRTONE is a BSD option
 - `CONFIG_DMESG` - depends on `sys/klog.h`
+-  Netcat UDP port is broken, `nc -l -p 4434 -u` gives `nc: can't connect to remote host: Address family not supported by protocol family`. Most likely reason is same as with `CONFIG_UDPSVD`
