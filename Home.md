@@ -16,6 +16,7 @@ All FreeBSD specific patches are shared with upstream.
 
 ## Known issues
 
+- FS `/compat/linux/proc` must be mounted to make ps and some other tools working
 - `CONFIG_UDPSVD` is not working, as udpio.c depends on `IP_PKTINFO` which is n/a on FreeBSD. Code needs to be adopted to use `IP_RECVDSTADDR` on BSD.
 - `CONFIG_ARPING` - BSD code to deal with raw socket is very different, not sure that porting this tool worth it. OSS arping using libnet as abstraction layer to solve it.
 - `CONFIG_DF` - Error on build, `libbb/find_mount_point.c:10:10: fatal error: 'mntent.h' file not found`
