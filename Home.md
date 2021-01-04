@@ -17,3 +17,4 @@ All FreeBSD specific patches are shared with upstream.
 ## Known issues
 
 - `CONFIG_UDPSVD` is not working, as udpio.c depends on `IP_PKTINFO` which is n/a on FreeBSD. Code needs to be adopted to use `IP_RECVDSTADDR` on BSD.
+- `CONFIG_ARPING` - BSD code to deal with raw socket is very different, not sure that porting this tool worth it. OSS arping using libnet as abstraction layer to solve it.
